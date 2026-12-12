@@ -1,5 +1,7 @@
 # eSIM SOS MCP server
 
+[![eSIM SOS MCP server](https://glama.ai/mcp/servers/uziame/esimsos-mcp/badges/score.svg)](https://glama.ai/mcp/servers/uziame/esimsos-mcp)
+
 [English](#english) · [Русский](#русский)
 
 ## English
@@ -64,6 +66,10 @@ Or the local package: `{ "mcpServers": { "esimsos": { "command": "npx", "args": 
 **ChatGPT.** Plugins → **+** → Add custom MCP server → enter a name and the URL `https://esimsos.net/api/mcp`, authentication: none → confirm the warning → Create as a plugin. Then start a new chat and pick the plugin with `@`. Availability depends on your plan and workspace policy. Docs: [Connect and test your plugin](https://developers.openai.com/apps-sdk/deploy/connect-chatgpt).
 
 **Any other client:** use the remote URL with Streamable HTTP, or run `npx -y github:esimsos/esimsos-mcp` over stdio. To debug: `npx @modelcontextprotocol/inspector`.
+
+### Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/uziame/esimsos-mcp): you can browse its tools, check its quality score and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 ### Privacy and limits
 
