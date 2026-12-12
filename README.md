@@ -9,7 +9,7 @@ An [MCP](https://modelcontextprotocol.io) server for [eSIM SOS](https://esimsos.
 Two ways to connect:
 
 - **Remote (recommended):** `https://esimsos.net/api/mcp` (Streamable HTTP, no sign-in).
-- **Local:** the `esimsos-mcp` package (stdio), installed straight from GitHub with `npx -y github:uziame/esimsos-mcp` (npm release coming soon). It is a thin proxy to the remote endpoint and needs no keys.
+- **Local:** the `esimsos-mcp` package (stdio), installed straight from GitHub with `npx -y github:esimsos/esimsos-mcp` (npm release coming soon). It is a thin proxy to the remote endpoint and needs no keys.
 
 ### Tools
 
@@ -22,7 +22,7 @@ Two ways to connect:
 | `order_status(order_id, email)` | Payment and delivery status (only when the email matches the order) |
 | `install_instructions(order_id, email)` | After payment: order page with the QR code and steps for iPhone and Android |
 
-Payment methods: `sbp` (Russian fast payments), `card` (Russian bank card), `card_foreign` (Visa/Mastercard issued abroad), `crypto_usdt`, `crypto_ton`.
+Payment methods: `sbp` (Russian fast payments), `card` (Russian bank card), `crypto_usdt`, `crypto_ton`. Cards issued outside Russia are not accepted at the moment; buyers abroad pay with crypto.
 
 ### Example prompts
 
@@ -43,7 +43,7 @@ Payment methods: `sbp` (Russian fast payments), `card` (Russian bank card), `car
   "mcpServers": {
     "esimsos": {
       "command": "npx",
-      "args": ["-y", "github:uziame/esimsos-mcp"]
+      "args": ["-y", "github:esimsos/esimsos-mcp"]
     }
   }
 }
@@ -59,11 +59,11 @@ Payment methods: `sbp` (Russian fast payments), `card` (Russian bank card), `car
 }
 ```
 
-Or the local package: `{ "mcpServers": { "esimsos": { "command": "npx", "args": ["-y", "github:uziame/esimsos-mcp"] } } }`.
+Or the local package: `{ "mcpServers": { "esimsos": { "command": "npx", "args": ["-y", "github:esimsos/esimsos-mcp"] } } }`.
 
 **ChatGPT.** Plugins → **+** → Add custom MCP server → enter a name and the URL `https://esimsos.net/api/mcp`, authentication: none → confirm the warning → Create as a plugin. Then start a new chat and pick the plugin with `@`. Availability depends on your plan and workspace policy. Docs: [Connect and test your plugin](https://developers.openai.com/apps-sdk/deploy/connect-chatgpt).
 
-**Any other client:** use the remote URL with Streamable HTTP, or run `npx -y github:uziame/esimsos-mcp` over stdio. To debug: `npx @modelcontextprotocol/inspector`.
+**Any other client:** use the remote URL with Streamable HTTP, or run `npx -y github:esimsos/esimsos-mcp` over stdio. To debug: `npx @modelcontextprotocol/inspector`.
 
 ### Privacy and limits
 
@@ -84,7 +84,7 @@ Support: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.ru. 
 Два способа подключения:
 
 - **Удалённо (рекомендуем):** `https://esimsos.net/api/mcp` (Streamable HTTP, без входа).
-- **Локально:** пакет `esimsos-mcp` (stdio), ставится прямо с GitHub: `npx -y github:uziame/esimsos-mcp` (в npm выйдет позже). Тонкий посредник к удалённому адресу, ключи не нужны.
+- **Локально:** пакет `esimsos-mcp` (stdio), ставится прямо с GitHub: `npx -y github:esimsos/esimsos-mcp` (в npm выйдет позже). Тонкий посредник к удалённому адресу, ключи не нужны.
 
 ### Инструменты
 
@@ -97,7 +97,7 @@ Support: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.ru. 
 | `order_status(order_id, email)` | Статус оплаты и выдачи (только если почта совпадает с заказом) |
 | `install_instructions(order_id, email)` | После оплаты: страница заказа с QR и шаги для iPhone и Android |
 
-Способы оплаты: `sbp` (СБП), `card` (карта российского банка), `card_foreign` (зарубежная Visa/Mastercard), `crypto_usdt`, `crypto_ton`.
+Способы оплаты: `sbp` (СБП), `card` (карта российского банка), `crypto_usdt`, `crypto_ton`. Зарубежные карты сейчас не принимаются: из-за границы — криптовалютой.
 
 ### Примеры запросов
 
@@ -118,7 +118,7 @@ Support: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.ru. 
   "mcpServers": {
     "esimsos": {
       "command": "npx",
-      "args": ["-y", "github:uziame/esimsos-mcp"]
+      "args": ["-y", "github:esimsos/esimsos-mcp"]
     }
   }
 }
@@ -134,11 +134,11 @@ Support: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.ru. 
 }
 ```
 
-Или локальный пакет: `{ "mcpServers": { "esimsos": { "command": "npx", "args": ["-y", "github:uziame/esimsos-mcp"] } } }`.
+Или локальный пакет: `{ "mcpServers": { "esimsos": { "command": "npx", "args": ["-y", "github:esimsos/esimsos-mcp"] } } }`.
 
 **ChatGPT.** Plugins → **+** → Add custom MCP server → название и адрес `https://esimsos.net/api/mcp`, аутентификация не нужна → подтвердите предупреждение → Create as a plugin. Затем новый чат и выбор плагина через `@`. Доступность зависит от тарифа и правил рабочего пространства. Документация: [Connect and test your plugin](https://developers.openai.com/apps-sdk/deploy/connect-chatgpt).
 
-**Другие клиенты:** удалённый адрес по Streamable HTTP или `npx -y github:uziame/esimsos-mcp` по stdio. Для отладки: `npx @modelcontextprotocol/inspector`.
+**Другие клиенты:** удалённый адрес по Streamable HTTP или `npx -y github:esimsos/esimsos-mcp` по stdio. Для отладки: `npx @modelcontextprotocol/inspector`.
 
 ### Данные и ограничения
 
