@@ -79,7 +79,7 @@ The server is listed on [Glama](https://glama.ai/mcp/servers/uziame/esimsos-mcp)
 - Orders created through MCP are counted with `utm_source=mcp`.
 - `ESIMSOS_MCP_URL` overrides the endpoint for the npm package (for testing).
 
-Support: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.ru. License: MIT.
+Support: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.net. License: MIT.
 
 ---
 
@@ -154,4 +154,4 @@ Support: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.ru. 
 - Заказы через MCP учитываются с меткой `utm_source=mcp`.
 - `ESIMSOS_MCP_URL` меняет адрес для npm-пакета (для проверки).
 
-Поддержка: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.ru. Лицензия MIT.
+Поддержка: Telegram [@esimsos_bot](https://t.me/esimsos_bot), support@esimsos.net. Лицензия MIT.
